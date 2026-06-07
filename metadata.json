@@ -1,0 +1,6 @@
+{
+  "name": "Tivele Music",
+  "description": "The ultimate Malawian music sharing, streaming, and download platform. Upload local hits, stream popular genres like Afrobeat, Gospel, and Local pop, and download tracks with a clean, responsive layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
